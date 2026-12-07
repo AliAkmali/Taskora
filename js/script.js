@@ -1,5 +1,7 @@
 "use strict"
 const imgEl = document.querySelectorAll(".Banner > img");
+const nextBannerBtn = document.querySelector(".rightBanner");
+const prevBannerBtn = document.querySelector(".leftBanner");
 let currentIndexBanner = 0;
 const nextBanner = () => {
   imgEl[currentIndexBanner].classList.remove("opacity-100", "visible");
