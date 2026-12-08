@@ -1,9 +1,5 @@
 "use strict";
 const sectionEl = document.querySelector(".productItems");
-// const navEl=document.querySelector(".navBtn")
-// const atag=document.createElement("a");
-// backBtn.textContent="Go Back Home";
-// navEl.prepend(backBtn);
 (async () => {
   try {
     const res = await fetch("https://fakestoreapi.com/products");
