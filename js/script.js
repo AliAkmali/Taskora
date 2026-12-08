@@ -1,4 +1,4 @@
-"use strict"
+"use strict";
 const imgEl = document.querySelectorAll(".Banner > img");
 const nextBannerBtn = document.querySelector(".rightBanner");
 const prevBannerBtn = document.querySelector(".leftBanner");
